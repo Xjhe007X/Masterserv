@@ -86,14 +86,12 @@
       ]
     },
     outros: {
-      nome: "Outros serviços",
+      nome: "Caixa d'água / Suportes",
       opcoes: [
         { id: "caixa", rotulo: "Limpeza de caixa d'água", preco: "a partir de R$ 230 por unidade",
           perguntas: [ { id: "qtd", texto: "Quantas caixas são?", opcoes: ["1", "2 ou mais"] } ] },
         { id: "suporte", rotulo: "Suporte de TV / câmeras", preco: "sob orçamento",
-          perguntas: [ { id: "tipo", texto: "Suporte fixo ou articulado? Qual o tamanho da TV?", opcoes: ["Fixo", "Articulado"] } ] },
-        { id: "geral", rotulo: "Outro serviço", preco: "me conta o que você precisa que o James avalia",
-          perguntas: [] }
+          perguntas: [ { id: "tipo", texto: "Suporte fixo ou articulado?", opcoes: ["Fixo", "Articulado"] } ] }
       ]
     }
   };
@@ -145,10 +143,21 @@
 
   function inicio() {
     state = { servico: null, opcao: null, respostas: {}, etapa: "inicio" };
-    msg("Olá! Sou o assistente da MasterServ Limeira. 🔧 Em menos de 1 minuto eu monto seu pedido de orçamento e te passo para o WhatsApp do James. O que você precisa?");
-    opcoes(Object.keys(SERVICOS).map(function (k) { return { id: k, rotulo: SERVICOS[k].nome }; }), function (o) {
+    msg("Olá! Sou o assistente da MasterServ Limeira. 🔧 É só tocar nas opções: em menos de 1 minuto eu monto seu pedido de orçamento e te passo para o WhatsApp do James. O que você precisa?");
+    var lista = Object.keys(SERVICOS).map(function (k) { return { id: k, rotulo: SERVICOS[k].nome }; });
+    lista.push({ id: "outros-direto", rotulo: "Outros" });
+    opcoes(lista, function (o) {
+      if (o.id === "outros-direto") return outrosDireto();
       state.servico = o.id; escolherOpcao();
     });
+  }
+  function outrosDireto() {
+    msg("Sem problema! Para qualquer outro serviço, fala direto com o James no WhatsApp — é só tocar no botão:");
+    var a = el('<a class="ms-cta" target="_blank" rel="noopener">Chamar no WhatsApp</a>');
+    a.href = linkWhats("Olá, MasterServ Limeira! Vim pelo site e quero um orçamento de um serviço. Pode me ajudar?");
+    body.appendChild(a);
+    opcoes([{ rotulo: "Ver os serviços" }], inicio);
+    body.scrollTop = body.scrollHeight;
   }
   function escolherOpcao() {
     var s = SERVICOS[state.servico];
@@ -161,7 +170,7 @@
   }
   function perguntar(i) {
     var ps = state.opcao.perguntas || [];
-    if (i >= ps.length) return bairro();
+    if (i >= ps.length) return finalizar();
     var p = ps[i];
     msg(p.texto);
     opcoes(p.opcoes.map(function (t) { return { rotulo: t }; }), function (o) {
@@ -171,17 +180,6 @@
       }
       perguntar(i + 1);
     });
-  }
-  function bairro() {
-    msg("Qual bairro/cidade do serviço? (atendemos Limeira e região, conforme disponibilidade)");
-    var wrap = el('<div class="ms-opts"></div>');
-    var inp = el('<input type="text" placeholder="Ex.: Centro, Limeira" style="flex:1;padding:9px;border:1px solid #b9c6d6;border-radius:8px">');
-    var b = el('<button class="ms-opt">Enviar</button>');
-    b.onclick = function () {
-      var v = inp.value.trim(); if (!v) return;
-      wrap.remove(); msg(v, true); state.respostas.bairro = v; finalizar();
-    };
-    wrap.appendChild(inp); wrap.appendChild(b); body.appendChild(wrap);
   }
   function finalizar() {
     var s = SERVICOS[state.servico], o = state.opcao;
