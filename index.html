@@ -745,13 +745,13 @@
         <div class="container">
             <div class="hero-inner">
                 <h2>Instalações e reparos técnicos, resolvidos com garantia</h2>
-                <p>Ar condicionado, elétrica, TV, câmeras, interfones e portões automáticos em Limeira e região. Atendimento rápido, profissionais qualificados.</p>
+                <p>Ar condicionado, elétrica, TV, câmeras, interfones, ventiladores e portões automáticos em Limeira e região. Atendimento rápido, profissionais qualificados.</p>
                 <div class="hero-actions">
                     <a href="#contact" class="btn">Solicitar orçamento</a>
                     <a href="https://wa.me/5519993007408" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> Falar no WhatsApp</a>
                 </div>
                 <div class="hero-stats">
-                    <div><strong>90 dias</strong><span>de garantia em todo serviço</span></div>
+                    <div><strong>Garantia</strong><span>90 dias (elétrica) e 6 meses em determinados serviços de ar-condicionado</span></div>
                     <div><strong>8+</strong><span>especialidades técnicas</span></div>
                     <div><strong>Limeira/SP</strong><span>e região</span></div>
                 </div>
@@ -764,7 +764,7 @@
             <div class="section-head">
                 <div class="eyebrow">O que fazemos</div>
                 <h2>Serviços especializados</h2>
-                <p>Cada visita já sai com diagnóstico, preço fechado e garantia de 90 dias.</p>
+                <p>Diagnóstico na visita e orçamento após avaliação, com garantia conforme o serviço.</p>
             </div>
             <div class="services-grid">
                 <div class="service-card">
@@ -806,7 +806,7 @@
                     <div class="service-body">
                         <h3>Câmeras de Segurança</h3>
                         <p>Instalação de CFTV e câmeras IP.</p>
-                        <span class="service-price">A partir de R$ 150</span>
+                        <span class="service-price">Sob orçamento</span>
                     </div>
                 </div>
                 <div class="service-card">
@@ -820,7 +820,7 @@
                     <div class="service-body">
                         <h3>Interfone e Fechadura</h3>
                         <p>Instalação de interfone e fechaduras digitais.</p>
-                        <span class="service-price">A partir de R$ 150</span>
+                        <span class="service-price">Sob orçamento</span>
                     </div>
                 </div>
                 <div class="service-card">
@@ -834,7 +834,7 @@
                     <div class="service-body">
                         <h3>Reparo Portão Elétrico</h3>
                         <p>Manutenção de motores e portões automáticos.</p>
-                        <span class="service-price">A partir de R$ 120</span>
+                        <span class="service-price">A partir de R$ 80 (mão de obra)</span>
                     </div>
                 </div>
                 <div class="service-card">
@@ -862,7 +862,7 @@
                     <div class="service-body">
                         <h3>Instalação de TVs</h3>
                         <p>Suportes fixos e articulados.</p>
-                        <span class="service-price">A partir de R$ 150</span>
+                        <span class="service-price">Sob orçamento</span>
                     </div>
                 </div>
                 <div class="service-card">
@@ -892,7 +892,7 @@
                     <p>A MasterServ Limeira é especializada em serviços de instalação e manutenção, oferecendo soluções rápidas e eficientes para sua casa ou empresa na região de Limeira/SP.</p>
                     <p>Nossa equipe é formada por profissionais qualificados e comprometidos com a qualidade do serviço e a satisfação do cliente.</p>
                     <p>Atendemos com agilidade e garantia em todos os serviços prestados, sempre com preços justos e transparentes.</p>
-                    <div class="about-badge"><i class="fas fa-shield-halved"></i> Garantia de 90 dias em todos os serviços</div>
+                    <div class="about-badge"><i class="fas fa-shield-halved"></i> Garantia de 90 dias (elétrica) e 6 meses em determinados serviços de ar-condicionado</div>
                 </div>
                 <div class="media-box ratio-4-3 about-image">
                     <img src="assets/equipe.jpg" alt="Equipe MasterServ Limeira" onerror="this.classList.add('img-missing')">
@@ -1060,255 +1060,11 @@
     </footer>
 
     <!-- Chatbot -->
-    <div class="ai-assistant">
-        <button class="ai-button" id="ai-assistant-button" aria-label="Abrir assistente virtual"><i class="bi bi-robot"></i></button>
-        <div class="ai-chat-container" id="ai-chat-container">
-            <div class="ai-chat-header">
-                <div>
-                    <h6>Assistente Virtual AI</h6>
-                    <small>MasterServ Limeira</small>
-                </div>
-                <button id="close-ai-chat" style="background:transparent; border:none; color:white; font-size:1.2rem; cursor:pointer;">✕</button>
-            </div>
-            <div class="ai-chat-messages" id="ai-chat-messages">
-                <div class="ai-message bot">
-                    <p>Olá! Sou a Inteligência Artificial da MasterServ. 🤖✨<br><br>Estou aqui para tirar suas dúvidas rapidamente e agendar serviços como:<br>🔹 Ar Condicionado<br>🔹 Elétrica e Chuveiros<br>🔹 Câmeras e Interfones<br>🔹 Portão elétrico<br><br>Como posso facilitar o seu dia hoje?</p>
-                    <div class="message-time">Agora</div>
-                </div>
-            </div>
-            <div class="ai-chat-input-container">
-                <div class="quick-suggestions">
-                    <div class="suggestion-chip" data-message="Ar condicionado">❄️ Ar Condicionado</div>
-                    <div class="suggestion-chip" data-message="Formas de pagamento">💳 Pagamento</div>
-                    <div class="suggestion-chip" data-message="Instalação de câmera">📷 Instalar Câmera</div>
-                    <div class="suggestion-chip" data-message="Reparo no portão elétrico">🚪 Portão Elétrico</div>
-                    <div class="suggestion-chip" data-message="Tomadas, interruptor, lâmpada">⚡ Elétrica</div>
-                    <div class="suggestion-chip" data-message="Preços">💰 Preços</div>
-                </div>
-                <div class="ai-chat-input">
-                    <input type="text" id="ai-chat-input" placeholder="Pergunte algo ao assistente...">
-                    <button id="ai-send-button"><i class="bi bi-send"></i></button>
-                </div>
-            </div>
-        </div>
-    </div>
+    <!-- Assistente antigo removido -->
 
 <script>
     // =====================================================================
-    // SEÇÃO 1: BASE DE CONHECIMENTO DO CHATBOT (Conhecimento da IA)
-    // =====================================================================
-    const knowledgeBase = {
-        servicos: {
-            "ar condicionado": { nome: "Ar Condicionado", preco: "Instalação a partir de R$ 450 | Higienização R$ 200 | Recarga de gás R$ 280", descricao: "Instalação e manutenção preventiva/corretiva.", detalhes: "Serviço com garantia, ferramentas adequadas, vácuo e testes de performance." },
-            "resistência": { nome: "Troca de Resistência", preco: "Mão de obra a partir de R$ 70 + valor da peça", descricao: "Substituição rápida e segura de resistências de chuveiro elétrico.", detalhes: "Inclui verificação de vazamentos e análise da fiação elétrica." },
-            "câmera": { nome: "Instalação de Câmeras", preco: "A partir de R$ 150 por câmera", descricao: "Projetos e instalação de câmeras de segurança CFTV e IP.", detalhes: "Deixamos tudo configurado no seu celular com gravação contínua." },
-            "interfone": { nome: "Interfone e Fechadura", preco: "A partir de R$ 150", descricao: "Instalação de interfones, porteiros eletrônicos e fechaduras digitais.", detalhes: "Configuração completa de senhas, tags e testes de acionamento." },
-            "portão elétrico": { nome: "Manutenção de Portão Elétrico", preco: "A partir de R$ 120 (visita técnica/diagnóstico)", descricao: "Reparos em motores, placas de comando, fim de curso e trilhos.", detalhes: "Codificação de controles remotos e lubrificação do sistema." },
-            "elétrica": { nome: "Serviços Elétricos em Geral", preco: "Tomada R$ 50 | Interruptor R$ 50 | Lâmpada R$ 30 (unidade)", descricao: "Manutenção e criação de novos pontos elétricos residenciais ou comerciais.", detalhes: "Trabalhamos com foco total na segurança da sua instalação." },
-            "tv": { nome: "Instalação de TV", preco: "A partir de R$ 150", descricao: "Fixação de TVs em painéis ou paredes com suporte fixo ou articulado.", detalhes: "Inclui nivelamento a laser e organização da fiação aparente." }
-        },
-        pagamento: "Para sua comodidade, trabalhamos com as seguintes formas de pagamento:\n\n💳 *Cartão de Crédito* (parcelamos em até 12x)\n🔗 *Link de Pagamento* (seguro e online)\n❖ *Pix* (transferência imediata)\n💵 *Dinheiro*",
-        garantia: "🛡️ *Importante:* Todos os nossos serviços contam com garantia legal de 90 dias, assegurando sua tranquilidade!"
-    };
-
-    // =====================================================================
-    // SEÇÃO 2: CLASSE CHATBOT E FUNÇÕES DA INTELIGÊNCIA ARTIFICIAL
-    // =====================================================================
-    class Chatbot {
-        constructor() {
-            this.conversationState = null;
-            this.lastServiceContext = null;
-            this.init();
-        }
-
-        init() {
-            this.setupEventListeners();
-        }
-
-        setupEventListeners() {
-            document.getElementById('ai-assistant-button').addEventListener('click', () => this.toggleChat());
-            document.getElementById('close-ai-chat').addEventListener('click', () => this.closeChat());
-            document.getElementById('ai-send-button').addEventListener('click', () => this.sendMessage());
-            document.getElementById('ai-chat-input').addEventListener('keypress', (e) => {
-                if (e.key === 'Enter') this.sendMessage();
-            });
-            document.querySelectorAll('.suggestion-chip').forEach(chip => {
-                chip.addEventListener('click', () => {
-                    document.getElementById('ai-chat-input').value = chip.getAttribute('data-message');
-                    this.sendMessage();
-                });
-            });
-        }
-
-        toggleChat() {
-            const container = document.getElementById('ai-chat-container');
-            container.style.display = container.style.display === 'flex' ? 'none' : 'flex';
-            if (container.style.display === 'flex') document.getElementById('ai-chat-input').focus();
-        }
-
-        closeChat() {
-            document.getElementById('ai-chat-container').style.display = 'none';
-        }
-
-        addMessage(text, isUser = false) {
-            const container = document.getElementById('ai-chat-messages');
-            const div = document.createElement('div');
-            div.className = `ai-message ${isUser ? 'user' : 'bot'}`;
-            div.innerHTML = `<p>${text.replace(/\n/g, '<br>')}</p><div class="message-time">${new Date().toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'})}</div>`;
-            container.appendChild(div);
-            container.scrollTop = container.scrollHeight;
-        }
-
-        showTypingIndicator() {
-            const container = document.getElementById('ai-chat-messages');
-            const div = document.createElement('div');
-            div.id = 'typing-indicator';
-            div.className = 'ai-message bot';
-            div.innerHTML = `<div class="ai-typing"><span></span><span></span><span></span></div>`;
-            container.appendChild(div);
-            container.scrollTop = container.scrollHeight;
-        }
-
-        removeTypingIndicator() {
-            const el = document.getElementById('typing-indicator');
-            if (el) el.remove();
-        }
-
-        resetConversationState() {
-            this.conversationState = null;
-            this.lastServiceContext = null;
-        }
-
-        processMessage(rawMsg) {
-            const msg = rawMsg.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
-
-            if (this.conversationState === 'awaiting_confirmation') {
-                const positiveResponses = ['sim', 'quero', 'vamos', 'pode', 'claro', 'gostaria', 'agenda', 'agendar', 's', 'bora', 'com certeza'];
-                const negativeResponses = ['nao', 'agora nao', 'depois', 'n', 'obrigado', 'so queria saber', 'deixa'];
-
-                if (positiveResponses.some(word => msg.includes(word))) {
-                    this.conversationState = 'awaiting_name';
-                    return 'Excelente escolha! 📝 Para eu preparar o seu atendimento, por favor, digite o seu *nome e sobrenome*:';
-                }
-                if (negativeResponses.some(word => msg.includes(word))) {
-                    this.resetConversationState();
-                    return 'Compreendo perfeitamente! Se mudar de ideia ou precisar de mais alguma informação técnica, estarei por aqui. 😉';
-                }
-            }
-
-            if (this.conversationState === 'awaiting_name') {
-                const userName = rawMsg.trim();
-                const serviceName = this.lastServiceContext || "Serviço Geral";
-
-                const whatsappMsg = `*Solicitação de Agendamento (via IA)*\n\n*Cliente:* ${userName}\n*Interesse:* ${serviceName}\n\nOlá, gostaria de verificar a disponibilidade na agenda, por favor.`;
-                const url = `https://wa.me/5519993007408?text=${encodeURIComponent(whatsappMsg)}`;
-
-                const responseText = `Tudo pronto, *${userName}*! Já organizei suas informações referentes a *${serviceName}*.\n\nPara concluirmos e você falar com um especialista humano, basta clicar no botão abaixo:\n\n<a href="${url}" target="_blank" style="background:#25D366; color:white; padding:10px 18px; border-radius:20px; text-decoration:none; display:inline-block; margin-top:10px; font-weight:bold;">📲 Confirmar no WhatsApp</a>`;
-
-                this.resetConversationState();
-                return responseText;
-            }
-
-            this.resetConversationState();
-            let response = '';
-            let triggerSchedule = false;
-
-            const greetings = ['ola', 'oi', 'oie', 'e ai', 'opa', 'bom dia', 'boa tarde', 'boa noite', 'tem alguem', 'ou', 'ow', 'alo'];
-            const howAreYou = ['tudo bem', 'tudo bom', 'como vai', 'beleza', 'joia', 'tudo certo', 'como voce esta'];
-
-            const isGreeting = greetings.some(g => msg === g || msg.startsWith(g + ' ') || msg.endsWith(' ' + g));
-            const isHowAreYou = howAreYou.some(h => msg.includes(h));
-
-            if (isGreeting || isHowAreYou) {
-                const currentHour = new Date().getHours();
-                let timeGreeting = 'Olá';
-                if (currentHour >= 5 && currentHour < 12) timeGreeting = 'Bom dia';
-                else if (currentHour >= 12 && currentHour < 18) timeGreeting = 'Boa tarde';
-                else timeGreeting = 'Boa noite';
-
-                let aiResponse = `${timeGreeting}! Sou a assistente virtual inteligente da MasterServ. 🤖✨\n\n`;
-                if (isHowAreYou) aiResponse += "Por aqui está tudo ótimo, funcionando 100%! 🔋\n\n";
-                aiResponse += "Como posso ajudar você hoje? Pode me perguntar sobre serviços como Ar Condicionado, Elétrica, Câmeras, ou solicitar nossa tabela de preços.";
-                return aiResponse;
-            }
-
-            const servicos = knowledgeBase.servicos;
-
-            if (msg.includes('ar condicionado') || msg.includes('split') || msg.includes('arcondicionado') || msg.includes('climatizacao')) {
-                this.lastServiceContext = servicos["ar condicionado"].nome;
-                response = `Encontrei as informações sobre *${servicos["ar condicionado"].nome}*! ❄️\n\n💰 *Valores:* ${servicos["ar condicionado"].preco}\n📝 *Descrição:* ${servicos["ar condicionado"].descricao}\n🛡️ *Detalhes:* ${servicos["ar condicionado"].detalhes}`;
-                triggerSchedule = true;
-            } else if (msg.includes('resistencia') || msg.includes('chuveiro') || msg.includes('queimou')) {
-                this.lastServiceContext = servicos["resistência"].nome;
-                response = `Entendi, você precisa de ajuda com *${servicos["resistência"].nome}*! 🚿\n\n💰 *Valores:* ${servicos["resistência"].preco}\n📝 *Descrição:* ${servicos["resistência"].descricao}\n🛡️ *Detalhes:* ${servicos["resistência"].detalhes}`;
-                triggerSchedule = true;
-            } else if (msg.includes('camera') || msg.includes('cftv') || msg.includes('seguranca') || msg.includes('intelbras')) {
-                this.lastServiceContext = servicos["câmera"].nome;
-                response = `Ótima escolha se preocupar com segurança. Sobre *${servicos["câmera"].nome}* temos: 📷\n\n💰 *Valores:* ${servicos["câmera"].preco}\n📝 *Descrição:* ${servicos["câmera"].descricao}`;
-                triggerSchedule = true;
-            } else if (msg.includes('interfone') || msg.includes('fechadura') || msg.includes('tag')) {
-                this.lastServiceContext = servicos["interfone"].nome;
-                response = `Claro! Sobre sistemas de *${servicos["interfone"].nome}*: 🔔\n\n💰 *Valores:* ${servicos["interfone"].preco}\n📝 *Descrição:* ${servicos["interfone"].descricao}`;
-                triggerSchedule = true;
-            } else if (msg.includes('portao') || msg.includes('motor') || msg.includes('controle')) {
-                this.lastServiceContext = servicos["portão elétrico"].nome;
-                response = `Seu portão parou? Sobre *${servicos["portão elétrico"].nome}*: 🚪\n\n💰 *Valores:* ${servicos["portão elétrico"].preco}\n📝 *Descrição:* ${servicos["portão elétrico"].descricao}`;
-                triggerSchedule = true;
-            } else if (msg.includes('tomada') || msg.includes('interruptor') || msg.includes('lampada') || msg.includes('eletrica') || msg.includes('disjuntor') || msg.includes('fio')) {
-                this.lastServiceContext = servicos["elétrica"].nome;
-                response = `Sobre *${servicos["elétrica"].nome}*: ⚡\n\n💰 *Valores:* ${servicos["elétrica"].preco}\n📝 *Descrição:* ${servicos["elétrica"].descricao}\n🛡️ *Detalhes:* ${servicos["elétrica"].detalhes}`;
-                triggerSchedule = true;
-            } else if (msg.includes('tv') || msg.includes('televisao') || msg.includes('suporte')) {
-                this.lastServiceContext = servicos["tv"].nome;
-                response = `Compreendido! Para *${servicos["tv"].nome}*: 📺\n\n💰 *Valores:* ${servicos["tv"].preco}\n📝 *Descrição:* ${servicos["tv"].descricao}`;
-                triggerSchedule = true;
-            } else if (msg.includes('pagamento') || msg.includes('pagar') || msg.includes('cartao') || msg.includes('pix') || msg.includes('parcela')) {
-                response = `💳 *CONDIÇÕES DE PAGAMENTO*\n\n${knowledgeBase.pagamento}`;
-                triggerSchedule = true;
-            } else if (msg.includes('preco') || msg.includes('valor') || msg.includes('quanto') || msg.includes('tabela')) {
-                response = `💲 *RESUMO DOS NOSSOS VALORES INICIAIS:*\n\n❄️ Ar Condicionado: R$ 450\n🚿 Chuveiro: R$ 70\n📷 Câmeras: R$ 150\n🔔 Interfone: R$ 150\n🚪 Portão: R$ 120\n⚡ Elétrica: R$ 50\n\n${knowledgeBase.garantia}\n_(Valores podem variar após avaliação)_`;
-                triggerSchedule = true;
-            } else if (msg.includes('obrigado') || msg.includes('valeu') || msg.includes('agradeco')) {
-                return 'Eu que agradeço o contato! ✨ Como uma inteligência artificial da MasterServ, meu objetivo é facilitar sua vida. Fique à vontade para retornar quando precisar!';
-            } else {
-                return `Compreendo. Como sou uma inteligência artificial em constante aprendizado, ainda não tenho a resposta exata para *" ${rawMsg} "*. 🤔\n\nMas não se preocupe! Posso transferir nosso chat diretamente para um especialista humano no WhatsApp para ele analisar seu caso:\n\n<a href="#" onclick="window.chatbot.redirectToWhatsApp('${rawMsg.replace(/'/g, "\\\\'")}'); return false;" style="background:#25D366; color:white; padding:8px 15px; border-radius:20px; text-decoration:none; display:inline-block; margin-top:10px;">📲 Falar com Especialista</a>`;
-            }
-
-            if (triggerSchedule) {
-                this.conversationState = 'awaiting_confirmation';
-                return `${response}\n\n👉 *Gostaria de aproveitar e já verificar a disponibilidade na nossa agenda para este serviço?* (Responda Sim ou Não)`;
-            }
-
-            return response;
-        }
-
-        redirectToWhatsApp(question) {
-            const msg = `*Dúvida transferida da IA do site*:\n"${question}"\n\nOlá, preciso de ajuda humana com isso.`;
-            window.open(`https://wa.me/5519993007408?text=${encodeURIComponent(msg)}`, '_blank');
-            this.addMessage("✅ Transferência realizada! Um de nossos especialistas dará continuidade ao seu atendimento no WhatsApp.", false);
-        }
-
-        sendMessage() {
-            const input = document.getElementById('ai-chat-input');
-            const msg = input.value.trim();
-            if (!msg) return;
-
-            this.addMessage(msg, true);
-            input.value = '';
-
-            this.showTypingIndicator();
-            setTimeout(() => {
-                this.removeTypingIndicator();
-                const response = this.processMessage(msg);
-                if (response) {
-                    this.addMessage(response, false);
-                }
-            }, 1000);
-        }
-    }
-
-    // =====================================================================
-    // SEÇÃO 3: INICIALIZAÇÃO GERAL DA PÁGINA
+    /* Assistente antigo removido */ // SEÇÃO 3: INICIALIZAÇÃO GERAL DA PÁGINA
     // =====================================================================
     document.addEventListener('DOMContentLoaded', function() {
         // Ano no rodapé
@@ -1335,9 +1091,9 @@
             window.open(`https://wa.me/5519993007408?text=${encodeURIComponent(message)}`, '_blank');
         });
 
-        window.chatbot = new Chatbot();
+        /* assistente antigo desativado */
     });
 </script>
 
-</body>
+<script src="masterserv-bot.js" defer></script></body>
 </html>
