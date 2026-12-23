@@ -6,36 +6,36 @@
 var PERFIL = 'https://www.instagram.com/masterservlimeira_/';
 function f(nome, legenda) { return { src: 'assets/' + nome, legenda: legenda }; }
 var SERVICOS = [
-{ chave:'ar', titulo:'Ar-Condicionado', instagram:'https://www.instagram.com/p/Dg91Gi-kzQQ/', termos:['ar condicionado','ar-condicionado','climatiza','serpentina','turbina','trabalho-ar'], fotos:[
+{ chave:'ar', titulo:'Ar-Condicionado', videos:[['Vídeo: higienização','https://www.instagram.com/reel/Dg0Usi6RjWx/'],['Vídeo: instalação','https://www.instagram.com/reel/DgX5sXQR_r8/']], instagram:'https://www.instagram.com/reel/Dg0Usi6RjWx/', termos:['ar condicionado','ar-condicionado','climatiza','serpentina','turbina','trabalho-ar'], fotos:[
 f('ar-condicionado-tecnico-luva-web.jpg','Técnico trabalhando no ar-condicionado'),
-f('ar-condicionado-tecnico-web.jpg','Manutenção de ar-condicionado'),
+ 
 f('ar-manutencao-web.jpg','Manutenção de ar-condicionado'),
 f('ar.jpg','Ar-condicionado instalado'),
 f('trabalho-ar.jpg','Serviço em ar-condicionado'),
 f('trabalho-ar1.jpg','Serviço em ar-condicionado'),
 f('trabalho-serpentina-suja.jpg','Turbina suja - antes da limpeza'),
 f('trabalho-serpentina-limpa.jpg','Turbina limpa - depois da limpeza')] },
-{ chave:'cameras', titulo:'Câmeras de Segurança', instagram:'https://www.instagram.com/p/DhC-tb1CThz/', termos:['camera','cftv','dvr','monitoramento'], fotos:[
+{ chave:'cameras', titulo:'Câmeras de Segurança', videos:[['Vídeo: câmeras','https://www.instagram.com/reel/Dgc6WEXRq94/']],instagram:'https://www.instagram.com/reel/Dgc6WEXRq94/', termos:['camera','cftv','dvr','monitoramento'], fotos:[
 f('camera.jpg','Câmera de segurança instalada'),
 f('trabalho-camera.jpg','Instalação de câmera de segurança')] },
 { chave:'cerca', titulo:'Cerca Elétrica', instagram:'https://www.instagram.com/p/DhJAIWskT8u/', termos:['cerca'], fotos:[
 f('cerca.jpg','Cerca elétrica instalada')] },
-{ chave:'interfone-fechadura', titulo:'Interfone e Fechadura', instagram:'https://www.instagram.com/p/DhNULx7pAIF/', termos:['interfone','fechadura','porteiro'], fotos:[
+{ chave:'interfone-fechadura', titulo:'Interfone e Fechadura', videos:[['Vídeo: fechadura eletrônica','https://www.instagram.com/reel/DeutG2Bvybn/'],['Vídeo: interfone','https://www.instagram.com/reel/DgdFvCGCue4/'],['Vídeo: vídeo porteiro','https://www.instagram.com/reel/Dd9iDJ0ipD3/']],instagram:'https://www.instagram.com/reel/DeutG2Bvybn/', termos:['interfone','fechadura','porteiro'], fotos:[
 f('interfone.jpg','Interfone instalado'),
 f('trabalho-interfone.jpg','Instalação de interfone')] },
-{ chave:'ventilador', titulo:'Ventilador de Teto', instagram:PERFIL, termos:['ventilador'], fotos:[
+{ chave:'ventilador', titulo:'Ventilador de Teto', videos:[['Vídeo: ventilador','https://www.instagram.com/reel/DgQNT5qA6sd/']], instagram:'https://www.instagram.com/reel/DgQNT5qA6sd/', termos:['ventilador'], fotos:[
 f('ventilador.jpg','Ventilador de teto instalado'),
 f('trabalho-ventilador.jpg','Instalação de ventilador de teto'),
 f('depois-ventilador-ligado-web.jpg','Ventilador instalado e ligado')] },
 { chave:'chuveiro', titulo:'Troca de Chuveiro', instagram:PERFIL, termos:['chuveiro','shower'], fotos:[
 f('chuveiro-instalado-web.jpg','Chuveiro instalado'),
 f('shower-installation.jpg','Instalação de chuveiro')] },
-{ chave:'tv', titulo:'Instalação de TV', instagram:PERFIL, termos:['instalacao-tv','trabalho-tv','tv-installation','tv.jpg',' tv','tvs','televisao'], fotos:[
+{ chave:'tv', titulo:'Instalação de TV', videos:[['Vídeo: instalação de TV','https://www.instagram.com/reel/DfnFLhNv99I/']], instagram:'https://www.instagram.com/reel/DfnFLhNv99I/', termos:['instalacao-tv','trabalho-tv','tv-installation','tv.jpg',' tv','tvs','televisao'], fotos:[
 f('instalacao-tv-web.jpg','TV instalada na parede'),
 f('trabalho-tv1.jpg','Instalação de TV'),
 f('tv-installation.jpg','Instalação de TV na parede'),
 f('tv.jpg','TV instalada')] },
-{ chave:'portao', titulo:'Portão Elétrico', instagram:PERFIL, termos:['portao'], fotos:[
+{ chave:'portao', titulo:'Portão Elétrico', videos:[['Vídeo: reparo de portão','https://www.instagram.com/reel/DgyHwfYx3Le/']], instagram:'https://www.instagram.com/reel/DgyHwfYx3Le/', termos:['portao'], fotos:[
 f('portao.jpg','Portão elétrico')] },
 { chave:'eletrica', titulo:'Elétrica em Geral', instagram:PERFIL, termos:['eletric','cable','outlet','cabos','iluminacao','quadro','disjuntor'], fotos:[
 f('eletrica.jpg','Serviço de elétrica'),
@@ -65,7 +65,7 @@ css.textContent=
 '.galeria-miniaturas{display:flex;gap:8px;overflow-x:auto;padding:8px 16px}'+
 '.galeria-miniaturas img{width:64px;height:64px;object-fit:cover;border-radius:8px;opacity:.55;cursor:pointer;flex:0 0 auto}'+
 '.galeria-miniaturas img.ativa{opacity:1;outline:2px solid #fff}'+
-'.galeria-rodape{display:flex;justify-content:center;padding:12px 16px 20px}'+
+'.galeria-rodape{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:12px 16px 20px}'+
 '.galeria-instagram{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff!important;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;font-size:1rem}';
 document.head.appendChild(css);
 var overlay=document.createElement('div');
@@ -83,12 +83,12 @@ var imgEl=overlay.querySelector('.galeria-palco img');
 var legendaEl=overlay.querySelector('.galeria-legenda');
 var contadorEl=overlay.querySelector('.galeria-contador');
 var miniaturasEl=overlay.querySelector('.galeria-miniaturas');
-var instagramEl=overlay.querySelector('.galeria-instagram');
+var rodapeEl=overlay.querySelector('.galeria-rodape');
 var atual=null,indice=0,toqueX=null;
 function montarMiniaturas(){miniaturasEl.innerHTML='';atual.fotos.forEach(function(foto,i){var t=document.createElement('img');t.src=foto.src;t.alt=foto.legenda;t.loading='lazy';t.addEventListener('click',function(){mostrar(i);});t.addEventListener('error',function(){t.remove();});miniaturasEl.appendChild(t);});}
 function mostrar(i){if(!atual||!atual.fotos.length)return;indice=(i+atual.fotos.length)%atual.fotos.length;var foto=atual.fotos[indice];imgEl.src=foto.src;imgEl.alt=foto.legenda;legendaEl.textContent=foto.legenda;contadorEl.textContent=(indice+1)+' de '+atual.fotos.length;var thumbs=miniaturasEl.children;for(var k=0;k<thumbs.length;k++)thumbs[k].className=k===indice?'ativa':'';if(thumbs[indice])thumbs[indice].scrollIntoView({block:'nearest',inline:'center'});}
 imgEl.addEventListener('error',function(){if(!atual)return;atual.fotos.splice(indice,1);if(atual.fotos.length){montarMiniaturas();mostrar(indice);}else fechar();});
-function abrir(servico,fotoInicial){atual={titulo:servico.titulo,instagram:servico.instagram,fotos:servico.fotos.slice()};tituloEl.textContent=servico.titulo;instagramEl.href=servico.instagram;montarMiniaturas();overlay.classList.add('aberta');document.body.style.overflow='hidden';var inicio=0;if(fotoInicial){for(var i=0;i<atual.fotos.length;i++){if(fotoInicial.indexOf(atual.fotos[i].src)!==-1){inicio=i;break;}}}mostrar(inicio);overlay.querySelector('.galeria-fechar').focus();}
+function abrir(servico,fotoInicial){atual={titulo:servico.titulo,instagram:servico.instagram,fotos:servico.fotos.slice()};tituloEl.textContent=servico.titulo;rodapeEl.innerHTML='';(servico.videos||[['Ver video no Instagram',servico.instagram]]).forEach(function(v){var a=document.createElement('a');a.className='galeria-instagram';a.href=v[1];a.target='_blank';a.rel='noopener noreferrer';a.textContent=v[0];rodapeEl.appendChild(a);});montarMiniaturas();overlay.classList.add('aberta');document.body.style.overflow='hidden';var inicio=0;if(fotoInicial){for(var i=0;i<atual.fotos.length;i++){if(fotoInicial.indexOf(atual.fotos[i].src)!==-1){inicio=i;break;}}}mostrar(inicio);overlay.querySelector('.galeria-fechar').focus();}
 function fechar(){overlay.classList.remove('aberta');document.body.style.overflow='';atual=null;}
 overlay.querySelector('.galeria-fechar').addEventListener('click',fechar);
 overlay.querySelector('.galeria-anterior').addEventListener('click',function(){mostrar(indice-1);});
