@@ -51,7 +51,7 @@ css.textContent=
 '.service-card .ver-fotos{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:6px 12px;border:1px solid currentColor;border-radius:999px;font-size:.85rem;font-weight:600;opacity:.85}'+
 '.service-card:hover .ver-fotos{opacity:1}'+
 '.gallery-item{cursor:pointer}'+
-'.galeria-overlay{position:fixed;inset:0;z-index:99999;background:rgba(8,10,14,.96);display:none;flex-direction:column;color:#fff}'+
+'.galeria-overlay{position:fixed;inset:0;z-index:2147483000;background:#080a0e;display:none;flex-direction:column;color:#fff}'+
 '.galeria-overlay.aberta{display:flex}'+
 '.galeria-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px}'+
 '.galeria-topo h3{margin:0;font-size:1.15rem;color:#fff}'+
